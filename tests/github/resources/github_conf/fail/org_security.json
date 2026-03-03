@@ -1,0 +1,12 @@
+{
+  "data": {
+    "organization": {
+      "name": "Bridgecrew",
+      "login": "nholuongut",
+      "description": "Secure public cloud infrastructure",
+      "ipAllowListEnabledSetting": "DISABLED",
+      "ipAllowListForInstalledAppsEnabledSetting": "DISABLED",
+      "requiresTwoFactorAuthentication": false
+    }
+  }
+}
